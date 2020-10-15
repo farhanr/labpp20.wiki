@@ -25,20 +25,17 @@ Cloning/Kloning sebuah repository bertujuan untuk membuat repo labpp20 lokal did
 ![](https://github.com/aan1508/tutor-files/blob/master/ac.png)<br/>
 2. Setelah folder `Git` dibuka, tekan `CTRL+L` , ketikkan `cmd` lalu tekan `Enter`. Akan terbuka sebuah terminal/cmd.<br/>
 ![](https://github.com/aan1508/tutor-files/blob/master/ad.png)<br/>
-3. Setting konfigurasi Git agar terkoneksi akun kalian, ketikkan kedua *command line* berikut:<br/>
-- `git config --global user.name "username-github-kalian"`.
-- `git config --global user.email "email@github.kalian"`.
-4. Untuk memulai cloning, buka repository labpp20 yang sudah di-fork tadi (github.com/username-kalian/labpp20). Pada bagian kanan atas, klik *Code > Clone*, lalu `copy` link yang ada didalamnya. i.e. `https://github..../labpp20.git`<br/>
+5. Untuk memulai cloning, buka repository labpp20 yang sudah di-fork tadi (github.com/username-kalian/labpp20). Pada bagian kanan atas, klik *Code > Clone*, lalu `copy` link yang ada didalamnya. i.e. `https://github..../labpp20.git`<br/>
 ![](https://github.com/aan1508/tutor-files/blob/master/ab.png)
-5. Kembali ke terminal cmd yang dibuka tadi, lakukan cloning dengan mengetikkan *command line* berikut:<br/>
+6. Kembali ke terminal cmd yang dibuka tadi, lakukan cloning dengan mengetikkan *command line* berikut:<br/>
 `git clone link-yg-tadi-dicopy`.<br/>
 ![](https://github.com/aan1508/tutor-files/blob/master/ae.png)
-6. Jika sudah selesai seperti gambar dibawah, cek direktori kalian. Jika sudah ada folder `labpp20`, berarti kalian sudah berhasil mengcloning repository labpp20 kalian dari GitHub ke folder Git!<br/>
+7. Jika sudah selesai seperti gambar dibawah, cek direktori kalian. Jika sudah ada folder `labpp20`, berarti kalian sudah berhasil mengcloning repository labpp20 kalian dari GitHub ke folder Git!<br/>
 ![](https://github.com/aan1508/tutor-files/blob/master/af.png)<br/>
 ![](https://github.com/aan1508/tutor-files/blob/master/ag.png)<br/>
-7. Buka folder `labpp20` tadi, akan muncul sebuah folder NIM `H071171527`, sekarang *rename** folder tersebut menjadi NIM kalian.<br/>
+8. Buka folder `labpp20` tadi, akan muncul sebuah folder NIM `H071171527`, sekarang *rename** folder tersebut menjadi NIM kalian.<br/>
 (Folder NIM `H071171527` yang tadi berisikan folder `praktikum-1` yang didalamnya terdapat file `latihan-1.java`), silahkan delete file tersebut.
-8. Selanjutnya adalah mengumpulkan tugas!
+9. Selanjutnya adalah mengumpulkan tugas!
 
 ## Mengumpulkan Tugas
 ### C. Add & Commit 
@@ -47,11 +44,11 @@ Add & Commit disini maksudnya adalah menambahkan file-file tugas ke *staging are
 3. Tambahkan file tugas-tugas yang kalian kerjakan ke *staging area*, ketikkan `git add *` lalu tekan `Enter`.
 4. Selanjutnya commit file yang tadi di-add, ketikkan `git commit -m "pesan-kalian"` lalu tekan `Enter`. Isikan pesan didalam tanda kutip sebagai pesan saat commit file.<br/>
 contoh: `git commit -m "tugas praktikum 1"`
-5. Selanjutnya adlah proses Push, Pushing berguna agar file yang kalian kerjakan secara lokal tersedia di situs github.com secara online.
+5. Selanjutnya adalah proses Push, Pushing berguna agar file yang kalian kerjakan secara lokal tersedia di situs github.com secara online.
 
 ### D. Push!
 Perintah push digunakan agar repo labpp20 lokal (di PC) sinkron dengan repo di labpp20 GitHub kalian.
-1. Pada terminal git, ketikkan *command line* berikut: `git push origin master`.
+1. Pada terminal git, ketikkan *command line* berikut: `git push`.
 2. Saat proses push, kadang kalian akan diminta untuk mengisi username & password. Jika terjadi, silahkan login terlebih dahulu.
 Setelah selesai, file yang tadi dikumpul akan ada di repo labpp20 GitHub kalian.
 3. File tugas sudah di-up ke repo GitHub labpp20 kalian. Tetapi agar isi repo ini tergabung ke repo labpp20 saya, maka kalian harus melakukan pull request!
